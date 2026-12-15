@@ -1,0 +1,7 @@
+model,MAE,RMSE,MSE,R2,vreme_treniranja_s
+Random Forest,1075,2699,7282602,0.893,284.0
+"Gradient Boosting (podešen, log cene)",1085,2529,6396019,0.906,71.8
+Linear Regression (log cene),1279,3296,10864600,0.84,4.9
+Decision Tree,1431,3721,13848415,0.796,19.5
+Gradient Boosting,1499,2987,8920983,0.869,10.4
+Linear Regression,2147,4257,18119189,0.733,3.4
